@@ -48,7 +48,7 @@ La idea es aprovechar Veeam como vehículo de transporte. En lugar de usar el mi
       <li><a href="https://miquelmariano.github.io/migracion-vsphere-vme-veeam/">Parte 9.1 - Migración con Veeam</a></li>
     </ul>
   </li>
-  <li>[Parte 10 - Comandos útiles]</li>
+  <li><a href="https://miquelmariano.github.io/comandos-utiles-virsh/">Parte 10 - Comandos útiles</a></li>
   <li><a href="https://miquelmariano.github.io/actualizaciones-vme-manager-y-nodos-hvm">Parte 11 - Gestión de actualizaciones en HPE VM Essentials</a></li>
 </ul>
 
